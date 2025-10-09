@@ -1,0 +1,75 @@
+Welche Aufgaben kann Bulma übernehmen?
+
+Layout-Strukturierung: Spalten, Container, Abschnitte, Fußzeilen
+
+Design-Elemente: Buttons, Karten, Formulare, Navigation
+
+Responsive Verhalten: Automatische Anpassung an Bildschirmgrößen
+
+
+Wie funktioniert das Layout?
+
+Bulma basiert auf Flexbox.
+
+Container: Zentriert Inhalte horizontal
+
+Section & Hero: Große Inhaltsbereiche oder Banner
+
+Columns & Column: Spaltenraster (bis zu 12 Spalten)
+
+Level & Media Object: Horizontale Ausrichtung von Elementen (z. B. für Social Media Layouts)
+
+Footer: Responsive Fußzeile mit beliebigen Inhalten
+
+
+Welche Klassen gibt es?
+
+Bulma hat vordefinierte CSS-Klassen, z. B.:
+
+Layout: columns, container – Spaltenraster, zentrierte Inhalte
+
+Buttons: button is-primary – Blauer Button
+
+Farben: has-text-danger – Roter Text
+
+Größe: is-size-4 – Textgröße
+
+Abstand: mt-5, mb-3 – Margin oben/unten
+
+Sichtbarkeit: is-hidden, is-flex – Anzeige steuern
+
+Formulare: input, field, label – Eingabefelder und Gruppen
+
+
+Wie kann man Bulma einbinden?
+
+Option 1: Per CDN (empfohlen)
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@1.0.4/css/bulma.min.css">
+
+Option 2: Lokal
+
+Lade bulma.min.css herunter
+
+Speichere sie z. B. im Ordner css/
+
+Binde sie ein:
+
+<link rel="stylesheet" href="css/bulma.min.css">
+
+
+Welche grafischen Elemente bietet Bulma?
+
+Buttons: mit Farben, Größen, Icons
+
+Cards: für Inhalte mit Bild, Text, Aktionen
+
+Formulare: Eingabefelder, Checkboxen, Dropdowns
+
+Navigation: Responsive Navbar
+
+Tiles: Rasterartige Inhaltsblöcke
+
+Modals: Pop-up Fenster (mit JS-Unterstützung)
+
+Tags, Badges, Icons: kleine visuelle Elemente
