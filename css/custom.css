@@ -105,3 +105,7 @@ strong {
   background-color: #f5f5f5;
   scroll-margin-top: 100px;
 }
+
+.orange {
+    color: rgb(255, 115, 0);
+}

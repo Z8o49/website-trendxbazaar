@@ -3,6 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="script.js"></script>
     <link rel="icon" href="images/trendxbazaar-favicon.png" type="image/x-icon">
     <link rel="stylesheet" href="css/bulma.min.css">
     <link rel="stylesheet" href="css/custom.css">
@@ -28,9 +29,9 @@
         </div>
         <div id="navbarMenuHeroA" class="navbar-menu">
           <div class="navbar-end">
-            <a href="index.html" class="navbar-item">Home</a>
-            <a href="" class="navbar-item">Über uns</a>
-            <a href="" class="navbar-item">Kontakt</a>
+             <a href="index.html" class="navbar-item"> Home </a>
+            <a href="impressum.html#datenschutz" class="navbar-item"> Über uns </a>
+            <a href="impressum.html#kontakt"class="navbar-item"> Kontakt </a>
             <span class="navbar-item">
               <a class="button is-primary is-inverted">
                 <span class="icon">
@@ -85,22 +86,22 @@
           </p>
         </div>
 
-        <div class="box" id="Kontakt">
+        <div class="box" id="kontakt">
           <h2 class="subtitle is-5 has-text-weight-semibold">Kontakt</h2>
               <p>
             Telefon: +41 79 123 45 67<br />
-            E-Mail: <a href="mailto:info@deine-domain.ch">trendxbazaar@gmx.ch</a>
+            E-Mail: <a class="orange" href="mailto:info@deine-domain.ch">trendxbazaar@gmx.ch</a>
           </p>
         </div>
 
-        <div class="box">
+        <div class="box" id="haftung">
           <h2 class="subtitle is-5 has-text-weight-semibold">Haftung für Inhalte</h2>
           <p>
             Als Diensteanbieter bin ich gemäß § 7 Abs.1 TMG für eigene Inhalte auf diesen Seiten nach den allgemeinen Gesetzen verantwortlich. Für fremde Inhalte übernehme ich keine Haftung.
           </p>
         </div>
 
-        <div class="box">
+        <div class="box" id="urheberrecht">
           <h2 class="subtitle is-5 has-text-weight-semibold">Urheberrecht</h2>
           <p>
             Die auf dieser Website erstellten Inhalte und Werke unterliegen dem schweizerischen Urheberrecht. 
@@ -110,7 +111,7 @@
           </p>
         </div>
 
-        <div class="box">
+        <div class="box" id="datenschutz">
           <h2 class="subtitle is-5 has-text-weight-semibold">Über uns</h2>
           <p>
             Diese Website wird von mir, Mattia T., als Einzelperson betrieben. 
@@ -123,5 +124,39 @@
   </div>
 </section>
 </main>
+<footer>
+        <!-- Vorlage mit Copilot angepasst und persönlich überarbeitet-->
+        <footer class="footer has-background-black has-text-white-ter">
+  <div class="container">
+    <div class="columns is-vcentered is-variable is-6">
+
+      <!-- Linke Spalte: Rechtliches & Impressum -->
+      <div class="column is-half">
+        <div class="content">
+          <p class="has-text-weight-bold is-size-6"><a href="impressum.html#haftung">Haftung</a></p>
+          <p class="is-size-7">Informationen über die Haftung der Website.</p>
+          <br />
+          <p class="has-text-weight-bold is-size-6"><a href="impressum.html">Impressum</a></p>
+          <p class="is-size-7">Verantwortlich für den Inhalt dieser Website.</p>
+        </div>
+      </div>
+
+      <!-- Rechte Spalte: Logo zentriert -->
+      <div class="column is-half has-text-centered">
+        <figure class="image is-96x96 is-inline-block mb-3">
+          <img src="images/trendxbazaar-logo-x.png" alt="Logo" />
+        </figure>
+        <p class="is-size-7 mt-2">
+          <strong>TrendXbazaar</strong> by Mattia Tuor.  
+          Code: <a href="https://github.com/Z8o49/website-trendxbazaar">GitHub</a>.
+          <br>
+          Diese Website basiert auf <a href="https://bulma.io">Bulma</a>.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</footer>
+    </footer>
 </body>
 </html>
