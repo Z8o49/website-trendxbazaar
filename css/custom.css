@@ -27,10 +27,6 @@ a.navbar-item.is-active {
     border-top-color: transparent;
 }
 
-.tabs.is-boxed li.is-active a:hover {
-    
-}
-
 .button.is-inverted {
     color: rgb(255, 115, 0);
     background-color: rgba(255, 115, 0, 0.274);;
@@ -70,4 +66,37 @@ a.navbar-item.is-active {
 
 .section {
     background-color: rgb(255, 234, 195);
+}
+
+.card:hover {
+    background-color: rgb(255, 115, 0);
+    color: white;
+    border-radius: 5%;
+
+}
+
+a {
+    color: white;
+}
+
+a:hover {
+    color: rgb(255, 115, 0);
+}
+
+strong {
+    color: rgb(255, 115, 0);
+}
+
+.navbar-burger span {
+    color: orange;
+}
+
+.navbar-burger span:hover {
+    color: rgb(255, 115, 0);
+}
+
+.image.is-4by3 .has-ratio, .image.is-4by3 img {
+    display: flex;
+    justify-content: center;
+    align-items: center
 }

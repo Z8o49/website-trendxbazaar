@@ -28,9 +28,9 @@
         </div>
         <div id="navbarMenuHeroC" class="navbar-menu">
           <div class="navbar-end">
-            <a class="navbar-item is-active"> Home </a>
-            <a class="navbar-item"> Examples </a>
-            <a class="navbar-item"> Documentation </a>
+            <a href="index.html" class="navbar-item is-active"> Home </a>
+            <a class="navbar-item"> Über uns </a>
+            <a class="navbar-item"> Kontakt </a>
             <span class="navbar-item">
               <a class="button is-success is-inverted">
                 <span class="icon">
@@ -59,12 +59,10 @@
     <nav class="tabs is-boxed is-fullwidth">
       <div class="container">
         <ul>
-          <li class="is-active"><a>Overview</a></li>
-          <li><a>Modifiers</a></li>
-          <li><a>Grid</a></li>
-          <li><a>Elements</a></li>
-          <li><a>Components</a></li>
-          <li><a>Layout</a></li>
+          <li class="is-active"><a href="index.html">Aktuelles</a></li>
+          <li><a href="shoes.html">Schuhkollektion</a></li>
+          <li><a href="sweatshirts.html">Sweatshirts</a></li>
+          <li><a href="legwear.html">Legwear</a></li>
         </ul>
       </div>
     </nav>
@@ -79,75 +77,79 @@
       
       <!-- Card 1: Neue Kollektion -->
       <div class="column is-one-third">
+        <a href="shoes.html">
         <div class="card">
           <div class="card-image">
             <figure class="image is-4by3">
-              <img src="https://bulma.io/assets/images/placeholders/1280x960.png" alt="Neue Kollektion" />
+              <img src="images/neu-bild.jpg" alt="Neue Kollektion Bild" />
             </figure>
           </div>
           <div class="card-content">
             <div class="media">
               <div class="media-left">
                 <figure class="image is-48x48">
-                  <img src="https://bulma.io/assets/images/placeholders/96x96.png" alt="Kollektion Icon" />
+                  <img src="images/neu-grafik.jpg" alt="Kollektion Icon neu" />
                 </figure>
               </div>
               <div class="media-content">
-                <p class="title is-4">Herbst-Kollektion</p>
-                <p class="subtitle is-6">@shopupdate</p>
+                <p class="title is-4">Neue Schuhe</p>
+                <p class="subtitle is-6">@shoeupdate</p>
               </div>
             </div>
             <div class="content">
-              Entdecke unsere neuen Sweatshirts und Legwear für die kalte Saison.
+              Entdecke unsere neuen Schuhe für die kalte Saison.
               <br />
               <time datetime="2025-10-10">10. Okt 2025</time>
             </div>
           </div>
         </div>
       </div>
+      </a>
 
       <!-- Card 2: Rabattaktion -->
       <div class="column is-one-third">
+        <a href="legwear.html">
         <div class="card">
           <div class="card-image">
             <figure class="image is-4by3">
-              <img src="https://bulma.io/assets/images/placeholders/1280x960.png" alt="Rabattaktion" />
+              <img src="images/rabatt-bild.jpg" alt="Rabattaktion Bild"/>
             </figure>
           </div>
           <div class="card-content">
             <div class="media">
               <div class="media-left">
                 <figure class="image is-48x48">
-                  <img src="https://bulma.io/assets/images/placeholders/96x96.png" alt="Rabatt Icon" />
+                  <img src="images/rabatt-grafik.jpg" alt="Rabatt Grafik" />
                 </figure>
               </div>
               <div class="media-content">
-                <p class="title is-4">Weekend Sale</p>
-                <p class="subtitle is-6">@angebote</p>
+                <p class="title is-4">Sweatshirt Sale</p>
+                <p class="subtitle is-6">@sale</p>
               </div>
             </div>
             <div class="content">
-              Nur dieses Wochenende: 20 % auf alle Shoes – jetzt zugreifen!
+              Nur dieses Wochenende: 20 % auf alle Schuhe – jetzt zugreifen!
               <br />
               <time datetime="2025-10-11">11. Okt 2025</time>
             </div>
           </div>
         </div>
       </div>
+      </a>
 
       <!-- Card 3: Pop-Up Event -->
       <div class="column is-one-third">
         <div class="card">
           <div class="card-image">
             <figure class="image is-4by3">
-              <img src="https://bulma.io/assets/images/placeholders/1280x960.png" alt="Event" />
+              <img src="images/event-bild.jpg" alt="Event Bild" />
             </figure>
           </div>
           <div class="card-content">
             <div class="media">
               <div class="media-left">
                 <figure class="image is-48x48">
-                  <img src="https://bulma.io/assets/images/placeholders/96x96.png" alt="Event Icon" />
+                  <img src="images/event-grafik.jpg" alt="Event Grafik" />
                 </figure>
               </div>
               <div class="media-content">
@@ -168,7 +170,38 @@
   </div>
 </section>
     </main>
+    <footer>
+        <!-- Vorlage mit Copilot angepasst und persönlich überarbeitet-->
+        <footer class="footer has-background-black has-text-white-ter">
+  <div class="container">
+    <div class="columns is-vcentered is-variable is-6">
 
-    
+      <!-- Linke Spalte: Rechtliches & Impressum -->
+      <div class="column is-half">
+        <div class="content">
+          <p class="has-text-weight-bold is-size-6">Rechtliches</p>
+          <p class="is-size-7">Informationen zu Datenschutz, AGB und rechtlichen Hinweisen.</p>
+          <br />
+          <p class="has-text-weight-bold is-size-6"><a href="impressum.html">Impressum</a></p>
+          <p class="is-size-7">Verantwortlich für den Inhalt dieser Website.</p>
+        </div>
+      </div>
+
+      <!-- Rechte Spalte: Logo zentriert -->
+      <div class="column is-half has-text-centered">
+        <figure class="image is-96x96 is-inline-block mb-3">
+          <img src="images/trendxbazaar-logo-x.png" alt="Logo" />
+        </figure>
+        <p class="is-size-7 mt-2">
+          <strong>TrendXbazaar</strong> by Mattia Tuor.  
+          Code: <a href="https://github.com/Z8o49/website-trendxbazaar">GitHub</a>.  
+          Content: <a href="">CC BY NC SA 4.0</a>.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</footer>
+    </footer>
 </body>
 </html>
