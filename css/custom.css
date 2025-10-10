@@ -1,0 +1,73 @@
+.hero-body {
+    background-color: black;
+}
+
+.hero-foot {
+    background-color: white;
+
+}
+
+.hero-head {
+    background-color: black;
+}
+
+a.navbar-item.is-active {
+    background-color: black;
+    border-style: solid;
+    border-width: 2px;
+    border-radius: 20%;
+}
+
+.tabs.is-boxed li.is-active a {
+    color: black;
+    border-color: transparent;
+    border-radius: 0%;
+    border-width: 2px;
+    background-color: rgb(255, 234, 195);
+    border-top-color: transparent;
+}
+
+.tabs.is-boxed li.is-active a:hover {
+    
+}
+
+.button.is-inverted {
+    color: rgb(255, 115, 0);
+    background-color: rgba(255, 115, 0, 0.274);;
+}
+.navbar-brand {
+    padding-top: 20px;
+}
+.navbar-end {
+    padding-top: 20px;
+}
+
+.navbar-item {
+    color: orange;
+}
+
+.navbar-item:hover {
+    color: rgb(255, 115, 0);
+    background-color: black;
+    border-radius: 5%;
+}
+
+.navbar-item:focus {
+    color: #00d1b2;
+}
+
+.navbar-item.is-active {
+    color: orange;
+}
+
+.navbar-item.is-active:hover {
+    color: rgb(255, 115, 0);
+}
+
+.tabs.is-boxed a {
+    border-color: transparent;
+}
+
+.section {
+    background-color: rgb(255, 234, 195);
+}
